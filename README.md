@@ -1,36 +1,138 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Clínica do Mármore — Luxury Website Redesign
 
-## Getting Started
+Complete redesign of the Clínica do Mármore website as a premium European luxury brand.
 
-First, run the development server:
+## Quick Start
 
 ```bash
+cd web
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Tech Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Next.js 16** (App Router, Server Components)
+- **React 19** + **TypeScript**
+- **Tailwind CSS 4**
+- **Framer Motion** (scroll reveals, transitions)
+- **Radix UI** + custom shadcn-style components
+- **React Hook Form** + **Zod** (contact form)
+- **next-themes** (optional dark mode)
 
-## Learn More
+## Project Structure
 
-To learn more about Next.js, take a look at the following resources:
+```
+web/
+├── public/images/          # Brand & project photography
+├── src/
+│   ├── app/                # Pages (App Router)
+│   ├── components/
+│   │   ├── layout/         # Header, Footer
+│   │   ├── sections/       # Page sections
+│   │   ├── shared/         # Reveal, SectionHeader
+│   │   └── ui/             # Button, Accordion
+│   ├── data/               # Content layer (CMS-ready)
+│   └── lib/                # Utilities
+└── docs/                   # UX strategy & design system
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Pages
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+| Route | Description |
+|-------|-------------|
+| `/` | Home — hero, projects, stones, services, process, testimonials, CTA |
+| `/empresa` | About — story, values, process, timeline, gallery |
+| `/projetos` | Portfolio — masonry grid with category filters |
+| `/projetos/[slug]` | Project detail — gallery, materials, services |
+| `/produtos` | Products — premium catalog with search & filters |
+| `/produtos/[slug]` | Product detail — specs, related products |
+| `/tratamentos` | Treatments — editorial sections with accordions |
+| `/pedras` | Stone types overview |
+| `/pedras/[slug]` | Stone detail — characteristics, products, gallery |
+| `/contacto` | Contact — map, form, office info, WhatsApp |
 
-## Deploy on Vercel
+## Design System
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Colors
+- **Primary:** Stone White `#FAF8F5`, Warm White, Travertine, Soft Sand
+- **Secondary:** Charcoal `#2C2C2E`, Dark Graphite, Natural Black
+- **Accent:** Brass `#B8956A`, Bronze, Stone Grey
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Typography
+- **Font:** Manrope (Google Fonts)
+- **Display headings:** 2.5rem–5rem, weight 300, tight tracking
+- **Labels:** Uppercase, 0.2em letter-spacing, brass color
+
+### Components
+- Glass panels with backdrop blur
+- Rounded corners (1–2rem)
+- Soft shadows, image zoom on hover
+- Staggered scroll reveals
+
+## SEO
+
+- Semantic HTML5 structure
+- Schema.org LocalBusiness JSON-LD
+- Open Graph metadata per page
+- Dynamic sitemap.xml and robots.txt
+- Optimized headings and internal linking
+
+## WooCommerce Integration
+
+The product catalog is currently powered by a static data layer (`src/data/products.ts`) with a premium UI designed to replace default WooCommerce templates.
+
+**To connect WooCommerce:**
+1. Use WooCommerce REST API or WPGraphQL
+2. Map product fields to the existing `Product` interface
+3. Replace static imports with API calls in Server Components
+4. Style cart/checkout with the same design tokens
+
+## CMS Recommendations
+
+| Option | Best For |
+|--------|----------|
+| **Sanity** | Rich editorial content, treatments, projects |
+| **Contentful** | Enterprise, multi-locale |
+| **WordPress + WPGraphQL** | Existing WooCommerce integration |
+| **Payload CMS** | Self-hosted, TypeScript-native |
+
+## Deployment
+
+### Vercel (Recommended)
+
+```bash
+cd web
+npx vercel
+```
+
+### Docker
+
+```bash
+docker build -t clinica-marmore .
+docker run -p 3000:3000 clinica-marmore
+```
+
+### Environment Variables
+
+```env
+NEXT_PUBLIC_SITE_URL=https://clinicadomarmore.pt
+# WooCommerce (optional)
+WOOCOMMERCE_URL=
+WOOCOMMERCE_KEY=
+WOOCOMMERCE_SECRET=
+```
+
+## Performance Targets
+
+- Lighthouse Performance: 95+
+- Image optimization via Next/Image (AVIF/WebP)
+- Server Components for static content
+- Lazy loading for below-fold images
+- Font display: swap
+
+## License
+
+Proprietary — Clínica do Mármore © 2026
