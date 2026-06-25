@@ -32,9 +32,9 @@ export function StoneCategoriesSection() {
                   sizes="(max-width: 768px) 100vw, 33vw"
                   className="object-cover image-zoom"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-natural-black/70 via-natural-black/10 to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-natural-black/70 via-natural-black/20 to-transparent" />
                 <div className="absolute bottom-0 p-8">
-                  <p className="label-upper text-brass mb-2">{stone.subtitle}</p>
+                  <p className="label-upper-on-image mb-2">{stone.subtitle}</p>
                   <h3 className="text-2xl font-light text-white tracking-tight">
                     {stone.name}
                   </h3>

@@ -36,9 +36,10 @@ export function FeaturedProjectsSection() {
                     sizes="(max-width: 768px) 100vw, 33vw"
                     className="object-cover image-zoom"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-natural-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                  <div className="absolute inset-0 image-overlay-bottom" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-natural-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                   <div className="absolute bottom-0 left-0 right-0 p-6 translate-y-2 group-hover:translate-y-0 transition-transform duration-500">
-                    <p className="label-upper text-brass mb-2">{project.category}</p>
+                    <p className="label-upper-on-image mb-2">{project.category}</p>
                     <h3 className="text-xl font-light text-white tracking-tight flex items-center gap-2">
                       {project.title}
                       <ArrowUpRight className="h-4 w-4 opacity-0 group-hover:opacity-100 transition-opacity" />

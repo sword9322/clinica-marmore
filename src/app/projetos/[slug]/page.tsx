@@ -43,9 +43,9 @@ export default async function ProjectDetailPage({ params }: Props) {
           sizes="100vw"
           className="object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-natural-black/60 to-transparent" />
+        <div className="absolute inset-0 image-overlay-hero" />
         <div className="absolute bottom-0 luxury-container pb-12">
-          <p className="label-upper text-brass mb-3">{project.category}</p>
+          <p className="label-upper-on-image mb-3">{project.category}</p>
           <h1 className="heading-section text-white">{project.title}</h1>
           <div className="flex items-center gap-2 mt-4 text-white/70 text-sm">
             <MapPin className="h-4 w-4" />

@@ -41,7 +41,7 @@ export function BeforeAfterSection() {
                 className="object-cover"
               />
               <div className="absolute inset-0 flex items-end p-6">
-                <span className="glass-panel rounded-full px-4 py-2 text-xs uppercase tracking-widest text-brass">
+                <span className="glass-panel rounded-full px-4 py-2 text-xs uppercase tracking-widest text-stone-white">
                   Depois
                 </span>
               </div>

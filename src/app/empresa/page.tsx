@@ -23,9 +23,9 @@ export default function AboutPage() {
           sizes="100vw"
           className="object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-natural-black/70 via-natural-black/30 to-natural-black/20" />
+        <div className="absolute inset-0 image-overlay-hero" />
         <div className="absolute bottom-0 luxury-container pb-16">
-          <p className="label-upper text-brass mb-4">Desde 1998</p>
+          <p className="label-upper-on-image mb-4">Desde 1998</p>
           <h1 className="heading-display text-white max-w-4xl">
             A arte de tratar bem a sua pedra
           </h1>

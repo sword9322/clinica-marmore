@@ -40,9 +40,9 @@ export default async function StoneDetailPage({ params }: Props) {
     <>
       <section className="relative h-[60vh] min-h-[400px]">
         <Image src={stone.image} alt={stone.name} fill priority sizes="100vw" className="object-cover" />
-        <div className="absolute inset-0 bg-gradient-to-t from-natural-black/60 to-transparent" />
+        <div className="absolute inset-0 image-overlay-hero" />
         <div className="absolute bottom-0 luxury-container pb-12">
-          <p className="label-upper text-brass mb-3">{stone.subtitle}</p>
+          <p className="label-upper-on-image mb-3">{stone.subtitle}</p>
           <h1 className="heading-section text-white">{stone.name}</h1>
         </div>
       </section>

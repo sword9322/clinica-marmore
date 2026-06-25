@@ -17,7 +17,7 @@ export function HeroSection() {
         sizes="100vw"
         className="object-cover"
       />
-      <div className="absolute inset-0 bg-gradient-to-b from-natural-black/40 via-natural-black/20 to-natural-black/60" />
+      <div className="absolute inset-0 image-overlay-hero" />
 
       <div className="relative z-10 flex h-full items-end">
         <div className="luxury-container pb-20 md:pb-28 w-full">
@@ -27,7 +27,7 @@ export function HeroSection() {
             transition={{ duration: 1, ease: [0.25, 0.46, 0.45, 0.94] }}
             className="max-w-4xl"
           >
-            <p className="label-upper text-brass mb-6">A arte de tratar bem a sua pedra</p>
+            <p className="label-upper-on-image mb-6">A arte de tratar bem a sua pedra</p>
             <h1 className="heading-display text-white text-balance mb-8">
               Excelência em pedra natural desde 1998
             </h1>
